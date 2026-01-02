@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001220701530",
+    "project_id": "expenseapp-f4a6c",
+    "storage_bucket": "expenseapp-f4a6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001220701530:android:ffab19ead06837f3ab4763",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC68uABOaioOtDpHeBReyqR3s_eyV33U-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
